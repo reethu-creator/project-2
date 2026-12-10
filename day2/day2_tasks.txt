@@ -1,0 +1,7 @@
+linux commands
+mkdir
+ls
+ls-lrt
+cd ..
+cd filename
+
